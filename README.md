@@ -45,7 +45,7 @@ Snooker Master TV fills your Android TV with a full-size, properly lit snooker t
 
 - **A five-minute lesson:** Aiming, pace, spin, naming a colour, safety and getting out of a snooker.
 - **Four tables to practise on:** Clear the colours, the line-up, ten long pots and ten snookers to escape.
-- **A table for today:** The same clearance and the same snooker for everyone that day. One try counts.
+- **A table for today:** The same clearance and the same snooker for everyone that day. One try counts, from your first shot.
 
 ### After the frame
 
