@@ -1,9 +1,11 @@
-Snooker Master TV 1.0.0, the first release.
+Snooker Master TV 1.0.1 puts right the faults found in the first release.
 
-- First release: a full-size snooker table on your TV, with everyone's phone as their cue over your home Wi-Fi. The TV remote and game controllers work too.
-- The real rules, with a referee who calls the score and can show you why a shot was a foul.
-- Eleven computer players at seven levels, a knockout for up to eight, a five-event career, and practice with a lesson and a table for each day.
-- Save a break of 20 or more as a clip on your phone, and see the shot each frame turned on.
-- Updates itself from torusapps.com once you allow it under Install unknown apps.
+- Play/Pause on the remote, and Start on a controller, pause the game. They used to play the shot.
+- A match you leave and carry on later keeps the time left on the clock, the three-miss warning and any foul still to be decided.
+- Everyone's saved breaks stay ready on their own phones, and pausing can't lose one while it's being saved.
+- Only matches count towards your best break. Today's table is one try, from your first shot, and what you've scored counts even if you leave.
+- A new phone can join when others have gone, messages from the game show on every page of the TV, and the TV's own screen saver comes on when nobody is playing.
+- With the TV's screen reader on, the remote can now play every shot.
+- The right hall comes back after the TV's settings are changed, and about twenty smaller faults are put right.
 
 For Android TV, Google TV and Fire TV with Android 8 or later. No adverts, no account and no tracking. Unofficial: not connected with any snooker player, venue, tour or governing body.
