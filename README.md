@@ -7,7 +7,7 @@
 <p align="center"><a href="https://torusapps.com/snookermastertv/"><b>Download Snooker Master TV APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/snookermastertv/privacy/">Privacy policy</a></p>
 
 <p align="center"><img src="screens/snookermastertv-1.webp" width="380" alt="A long shot lined up on the TV"> <img src="screens/snookermastertv-2.webp" width="380" alt="The view from behind the cue"></p>
-<p align="center"><img src="screens/snookermastertv-3.webp" width="380" alt="The home screen with the code to join"> <img src="screens/snookermastertv-4.webp" width="200" alt="A phone as the cue"></p>
+<p align="center"><img src="screens/snookermastertv-3.webp" width="380" alt="The home screen with the code to join"> <img src="screens/snookermastertv-4.webp" width="200" alt="A phone as the cue, with a small table to pick a ball on"></p>
 
 ## About Snooker Master TV
 
@@ -17,7 +17,7 @@ Snooker Master TV fills your Android TV with a full-size, properly lit snooker t
 ### The table on the TV, the cue in your hand
 
 - **A full-size table, properly lit:** The balls reflect the lamp, the cloth and each other, and every shadow softens the further it falls. On a slower TV the reflections go first, never the movement.
-- **A phone that feels like a cue:** You see the ball you're aiming at from low behind it, with a ghost of the white where it will land. Drag to turn, use the arrows for hair's-breadth moves, and pull the slider back as far as you want to hit it.
+- **A phone that feels like a cue:** You see the ball you're aiming at from low behind it, with a ghost of the white where it will land. Touch any ball on the small table to aim at it. Drag to turn, use the arrows for hair's-breadth moves, and pull the slider back as far as you want to hit it.
 - **Spin that matters:** Touch the white for screw, follow or side, and raise the butt to play over a ball. The shot swerves, throws and checks the way it does on real cloth.
 - **Cameras like the television:** The whole table while you think, the television view as the balls run, and a slow-motion look at the pocket for a good pot.
 
