@@ -1,8 +1,8 @@
-Snooker Master TV 1.0.8: the ball goes where the line points.
+Snooker Master TV 1.0.9: see your cushion shots.
 
-- Once you've set the line, it stays put. The ball goes down it at any power, with any top, screw or side. Before, a hard shot could send it wide of a line that looked right.
-- Spin still changes where the white goes after it hits the ball.
-- New in Settings: Advanced cueing. Turn it on and side on the white moves the line, as on a real table. Without side, the line still stays put. It's off until you choose it, and it's the same for everyone at the table.
+- The line now carries on off the cushion and shows where the white goes next, on the TV and on your phone. Side and power bend it, just as they will when you play the shot.
+- Aiming help sets how long that line is: Full goes three quarters of the way to the next ball or cushion, Short a quarter of the way, and None has no line.
+- On your phone, pinch out until the whole table is in view. It stays there while you pull the cue back.
 
 Everything saved on the TV stays when you update.
 
