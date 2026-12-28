@@ -11,7 +11,7 @@
 
 ## About Snooker Master TV
 
-Snooker Master TV fills your Android TV with a full-size, properly lit snooker table and makes everyone's phone the cue: line up on the close-up, touch the white for spin, pull back and let go. The real rules are built in, with a referee who calls the score and shows you why a shot was a foul. Eleven computer players at seven levels, a knockout for up to eight, a career, daily practice, and your big breaks saved as clips on your phone. No app to install, iPhones too. It works with the TV remote and game controllers as well, with no adverts, no account and nothing to buy.
+Snooker Master TV fills your Android TV with a full-size, properly lit snooker table and makes everyone's phone the cue: line up on the close-up, touch the white for spin, pull back and let go. The real rules are built in, with a referee who calls the score and shows you why a shot was a foul. Fifteen computer players at seven levels, a knockout for up to eight, a career, daily practice, and your big breaks saved as clips on your phone. No app to install, iPhones too. It works with the TV remote and game controllers as well, with no adverts, no account and nothing to buy.
 
 
 ### The table on the TV, the cue in your hand
@@ -29,7 +29,7 @@ Snooker Master TV fills your Android TV with a full-size, properly lit snooker t
 - **Why was that a foul?** Press the button and the TV plays the shot again, marks what went wrong and tells you the points and the choices.
 - **Your kind of frame:** Fifteen reds, ten, six, or ten minutes against the clock. One frame or best of any odd number up to 35, singles or pairs, with club rules if you'd rather leave out the miss.
 
-### Eleven computer players
+### Fifteen computer players
 
 - **Seven levels:** From someone who hits it hard and hopes to a champion who clears up from one chance.
 - **They play snooker, not just pots:** They play safe, lay snookers, get out of yours and build breaks a few shots ahead. Each has habits of their own.
