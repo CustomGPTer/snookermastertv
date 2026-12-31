@@ -1,9 +1,7 @@
-Snooker Master TV 1.0.11: better replays and four new players.
+Snooker Master TV 1.0.12
 
-- Replays now show the whole shot, from the strike to the pot, and slow down as the ball drops. Choose Best shots, Every pot or Off in Settings.
-- Four new computer players: Derek, Sheila, Kev and Priya, from beginner to intermediate.
-- Against computer players, a frame that can't be won is given up for you after four seconds. Press Play on to carry on. You can switch this off in Settings, under Lost frames.
+New
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- Snooker Master TV follows your TV's language, or pick one in Settings > Language.
 
-Everything saved on the TV stays when you update.
-
-More: https://torusapps.com/snookermastertv/
+Nothing else has changed. Install over your current Snooker Master TV to keep everything.
